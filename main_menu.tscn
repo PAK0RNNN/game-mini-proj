@@ -1,0 +1,119 @@
+[gd_scene format=3 uid="uid://qy7eitxtwm0o"]
+
+[ext_resource type="Script" uid="uid://bmcbx1agpmn58" path="res://main_menu.gd" id="1_06t4h"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_rhts7"]
+bg_color = Color(0.22745098, 0.22745098, 0.22745098, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+corner_detail = 16
+shadow_size = 2
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7vrkn"]
+bg_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+corner_detail = 20
+shadow_size = 2
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_fu7sn"]
+bg_color = Color(0.07484526, 0.07484528, 0.07484526, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+corner_detail = 16
+shadow_size = 2
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_06t4h"]
+bg_color = Color(0.2285108, 0.22851083, 0.22851068, 1)
+corner_radius_top_left = 1000
+corner_radius_top_right = 1000
+corner_radius_bottom_right = 1000
+corner_radius_bottom_left = 1000
+corner_detail = 20
+shadow_size = 1
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jix8l"]
+bg_color = Color(0.07484526, 0.07484528, 0.07484526, 1)
+corner_radius_top_left = 1000
+corner_radius_top_right = 1000
+corner_radius_bottom_right = 1000
+corner_radius_bottom_left = 1000
+corner_detail = 20
+shadow_size = 2
+
+[node name="MainMenu" type="Control" unique_id=1484451751]
+layout_mode = 3
+anchor_left = 0.46100003
+anchor_top = 0.45700002
+anchor_right = 0.546
+anchor_bottom = 0.53300005
+offset_left = -26.072021
+offset_top = -3.1360168
+offset_right = 3.0079956
+offset_bottom = 6.615967
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_06t4h")
+
+[node name="Button" type="Button" parent="." unique_id=1823232428]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -0.9173228
+anchor_top = -0.89830524
+anchor_right = 1.9173229
+anchor_bottom = 1.8983052
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.83033526, 0.8303351, 0.8303351, 1)
+theme_override_font_sizes/font_size = 42
+theme_override_styles/normal = SubResource("StyleBoxFlat_rhts7")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_7vrkn")
+theme_override_styles/hover = SubResource("StyleBoxFlat_fu7sn")
+text = "START GAME
+"
+metadata/_edit_use_anchors_ = true
+
+[node name="Button" type="Button" parent="Button" unique_id=1191508199]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 194.5
+offset_top = 140.99998
+offset_right = 386.5
+offset_bottom = 222.99998
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_colors/font_color = Color(0.83033526, 0.8303351, 0.8303351, 1)
+theme_override_font_sizes/font_size = 42
+theme_override_styles/normal = SubResource("StyleBoxFlat_rhts7")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_7vrkn")
+theme_override_styles/hover = SubResource("StyleBoxFlat_fu7sn")
+text = "EXIT"
+
+[node name="Button2" type="Button" parent="." unique_id=1592481364]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -3.8503938
+anchor_top = 4.355932
+anchor_right = -3.1023622
+anchor_bottom = 5.7966104
+grow_vertical = 0
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxFlat_06t4h")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_7vrkn")
+theme_override_styles/hover = SubResource("StyleBoxFlat_jix8l")
+text = "⚙︎"
+metadata/_edit_use_anchors_ = true
+
+[connection signal="pressed" from="Button" to="." method="_on_STARTGAME_pressed"]
+[connection signal="pressed" from="Button/Button" to="." method="_on_EXIT_pressed"]
+[connection signal="pressed" from="Button2" to="." method="_on_setting_2_pressed"]
