@@ -1,5 +1,29 @@
 [gd_scene format=3 uid="uid://d1xx1popxrin5"]
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ihbon"]
+bg_color = Color(0.3854925, 0.38549247, 0.38549247, 1)
+corner_radius_top_left = 1000
+corner_radius_top_right = 1000
+corner_radius_bottom_right = 1000
+corner_radius_bottom_left = 1000
+corner_detail = 20
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1oj5k"]
+bg_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 1000
+corner_radius_top_right = 1000
+corner_radius_bottom_right = 1000
+corner_radius_bottom_left = 1000
+corner_detail = 20
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_yx7mw"]
+bg_color = Color(0.40641972, 0.40641975, 0.4064196, 1)
+corner_radius_top_left = 1000
+corner_radius_top_right = 1000
+corner_radius_bottom_right = 1000
+corner_radius_bottom_left = 1000
+corner_detail = 20
+
 [node name="MainGame" type="Control" unique_id=1608862226]
 layout_mode = 3
 anchors_preset = 15
@@ -7,3 +31,41 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+
+[node name="Button" type="Button" parent="." unique_id=890262482]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -328.0
+offset_top = 10.0
+offset_right = -103.0
+offset_bottom = 201.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 35
+theme_override_styles/normal = SubResource("StyleBoxFlat_ihbon")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_1oj5k")
+theme_override_styles/hover = SubResource("StyleBoxFlat_yx7mw")
+text = "Stage 1"
+
+[node name="Button" type="Button" parent="Button" unique_id=722524424]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 236.5
+offset_top = -354.5
+offset_right = 461.5
+offset_bottom = -163.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 35
+theme_override_styles/normal = SubResource("StyleBoxFlat_ihbon")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_1oj5k")
+theme_override_styles/hover = SubResource("StyleBoxFlat_yx7mw")
+text = "Stage 2"
